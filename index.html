@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vicky Chen | Chinese ⇄ English Translator & Interpreter</title>
+<meta name="description" content="Vicky Chen, Chinese-English translator and interpreter with 10+ years of experience. Contracted interpreter and translator for the Taichung City Government Labor Affairs Bureau since 2016.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1f1f1f);--ink:light-dark(#202124,#e8eaed);--mute:light-dark(#5f6368,#9aa0a6);--card:light-dark(#ffffff,#2a2b2e);--edge:light-dark(#dadce0,#3c4043);--soft:light-dark(#f1f3f4,#303134);--b:#1a73e8;--r:#ea4335;--y:#fbbc04;--g:#34a853}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Google Sans",Roboto,"Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+html[lang=en] .zh,html[lang=zh-Hant] .en{display:none!important}
+main{max-width:800px;margin:0 auto;padding:clamp(28px,6vw,64px) max(5vw,16px) 40px}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--b);outline-offset:3px;border-radius:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.bar{display:flex;justify-content:flex-end;padding:14px max(5vw,16px) 0}
+.seg{display:inline-flex;background:var(--soft);border-radius:999px;padding:4px}
+.seg button{min-height:40px;min-width:64px;border:0;border-radius:999px;background:transparent;color:var(--ink);font:500 15px Roboto,"Noto Sans TC",sans-serif;cursor:pointer;padding:0 14px}
+.seg button[aria-pressed=true]{background:var(--b);color:#fff}
+
+.top{text-align:center}
+.dots{display:inline-flex;gap:10px;margin-bottom:22px}
+.dots i{width:16px;height:16px;border-radius:50%;animation:hop 1.6s ease-in-out infinite}
+.dots i:nth-child(1){background:var(--b)}.dots i:nth-child(2){background:var(--r);animation-delay:.15s}.dots i:nth-child(3){background:var(--y);animation-delay:.3s}.dots i:nth-child(4){background:var(--g);animation-delay:.45s}
+@keyframes hop{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-8px)}}
+h1{font-size:clamp(38px,7vw,56px);font-weight:500;letter-spacing:-.02em;line-height:1.05;margin:0}
+.sub{color:var(--mute);font-size:18px;margin:12px 0 22px}
+.sum{font-size:clamp(19px,2.6vw,23px);line-height:1.45;max-width:640px;margin:0 auto 24px;text-wrap:balance}
+.sum b{color:var(--b);font-weight:700}
+.pill{display:flex;align-items:center;gap:12px;max-width:600px;margin:0 auto;border:1px solid var(--edge);border-radius:999px;padding:12px 22px;background:var(--card);box-shadow:0 1px 6px rgba(32,33,36,.18);text-align:left}
+.pill svg{flex:none}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:20px}
+.chips span{border-radius:8px;padding:7px 14px;font-size:14px;font-weight:500;color:#fff}
+
+section{margin-top:44px}
+h2{font-size:22px;font-weight:500;margin:0 0 14px;display:flex;align-items:center;gap:10px}
+h2 b{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--edge);border-radius:16px;padding:18px;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:0 2px 10px rgba(32,33,36,.2);transform:translateY(-2px)}
+.ic{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:700;font-size:18px}
+.card strong{display:block;font-weight:500;font-size:16px;line-height:1.35}
+.card small{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+.card em{font-style:normal;color:var(--b);font-size:14px;font-weight:500;display:inline-block;margin-top:8px}
+.wide{grid-column:1/-1}
+@media(max-width:620px){.cards{grid-template-columns:1fr}}
+
+.foot{margin-top:44px;border-top:1px solid var(--edge);padding-top:24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.foot p{margin:0;color:var(--mute)}
+.foot p b{color:var(--ink);font-weight:500}
+.btn{min-height:44px;padding:0 22px;border-radius:999px;border:0;background:var(--b);color:#fff;font:500 15px Roboto,"Noto Sans TC",sans-serif;cursor:pointer}
+#msg{width:100%;font-size:14px;color:var(--g);min-height:1.3em}
+</style>
+</head>
+<body>
+
+<div class="bar"><div class="seg" role="group" aria-label="Language 語言"><button type="button" data-l="zh-Hant">中文</button><button type="button" data-l="en">EN</button></div></div>
+
+<main>
+<header class="top">
+  <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <h1>Vicky Chen</h1>
+  <p class="sub"><span class="en">Chinese ⇄ English Translator &amp; Interpreter</span><span class="zh">中英口筆譯</span></p>
+  <p class="sum">
+    <span class="en">With <b>10+ years</b> in English and translation, I deliver fast turnaround, accurate quality and publication-ready output on every project.</span>
+    <span class="zh">擁有 <b>10 年以上</b>英文及翻譯經驗，速度快、品質精準、產出即可直接排版發布。</span>
+  </p>
+  <div class="pill">
+    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5" fill="none" stroke="var(--mute)" stroke-width="2.2"/><path d="M15 15l6 6" stroke="var(--mute)" stroke-width="2.2" stroke-linecap="round"/></svg>
+    <span class="en">Contracted interpreter &amp; translator, Taichung City Government Labor Affairs Bureau, since 2016</span>
+    <span class="zh">2016 年起擔任臺中市政府勞工局口筆譯特約專員</span>
+  </div>
+  <div class="chips">
+    <span style="background:var(--b)"><span class="en">Speed</span><span class="zh">速度</span></span>
+    <span style="background:var(--r)"><span class="en">Quality</span><span class="zh">品質</span></span>
+    <span style="background:var(--y);color:#202124"><span class="en">Ready-to-publish output</span><span class="zh">產出到位</span></span>
+    <span style="background:var(--g)"><span class="en">AI-assisted workflow</span><span class="zh">善用 AI 工具</span></span>
+  </div>
+</header>
+
+<section aria-labelledby="t1">
+  <h2 id="t1"><b style="background:var(--b)"></b><span class="en">Translation samples</span><span class="zh">翻譯作品</span></h2>
+  <div class="cards" id="docs"></div>
+</section>
+
+<section aria-labelledby="t2">
+  <h2 id="t2"><b style="background:var(--g)"></b><span class="en">Built with AI tools</span><span class="zh">善用 AI 工具製作網站</span></h2>
+  <div class="cards">
+    <a class="card wide" href="https://hr-vision-ai-new-v5.vercel.app/" target="_blank" rel="noopener">
+      <span class="ic" style="background:var(--g)">AI</span>
+      <span><strong>HR Vision AI</strong>
+      <small class="en">Bilingual (繁中 / English) AI recruitment website I built with AI tools, combining translation with AI workflows for fast, consistent bilingual content.</small>
+      <small class="zh">運用 AI 工具打造的中英雙語（繁中 / English）AI 招募網站，結合翻譯專業與 AI 流程，快速產出一致的雙語內容。</small>
+      <em><span class="en">Visit website ↗</span><span class="zh">前往網站 ↗</span></em></span>
+    </a>
+  </div>
+</section>
+
+<section aria-labelledby="t3">
+  <h2 id="t3"><b style="background:var(--y)"></b><span class="en">Résumé</span><span class="zh">履歷</span></h2>
+  <div class="cards">
+    <a class="card wide" href="https://claude.ai/artifact/8cyNWWnCJ5C1ArvgYNxVVj" target="_blank" rel="noopener">
+      <span class="ic" style="background:var(--y);color:#202124">CV</span>
+      <span><strong><span class="en">Translator &amp; Interpreter CV</span><span class="zh">口筆譯履歷</span></strong>
+      <small class="en">Experience, domains, education and certifications</small><small class="zh">經歷、專業領域、學歷與證照</small>
+      <em><span class="en">Open CV ↗</span><span class="zh">開啟履歷 ↗</span></em></span>
+    </a>
+  </div>
+</section>
+
+<footer class="foot">
+  <p><b>mshappyj@gmail.com</b> · 0968-665-803 · <span class="en">Taichung, Taiwan</span><span class="zh">臺中市</span></p>
+  <button class="btn" id="copy" type="button"><span class="en">Copy email</span><span class="zh">複製 Email</span></button>
+  <span id="msg" aria-live="polite"></span>
+</footer>
+</main>
+
+<script>
+{
+const D=[
+ ['臺中市政府勞工局 微電車掛牌、保險及用路安全宣導','Taichung Labor Affairs Bureau · Electric micro-scooter registration, insurance & road safety','https://docs.google.com/document/d/1goHNp0ylDPwpkQ8lP_1UoLXlQiJZCYH-/edit?usp=drive_link&ouid=106138053309827654018&rtpof=true&sd=true','var(--b)'],
+ ['臺中市政府勞工局 就安科','Taichung Labor Affairs Bureau · Employment Safety Division','https://docs.google.com/document/d/1j230LYeCYKP1fds1sj_vGhoATD6yGUsH/edit?usp=drive_link&ouid=106138053309827654018&rtpof=true&sd=true','var(--r)'],
+ ['臺中市政府勞工局 聘僱外國人相關法令宣導','Taichung Labor Affairs Bureau · Legal notice on employing foreign workers','https://docs.google.com/document/d/12lff1M-QHuA3I8dy-PO0Roscg7Xm_6X-/edit?usp=drive_link&ouid=106138053309827654018&rtpof=true&sd=true','var(--y)'],
+ ['臺中市政府衛生局 健康宣導','Taichung Public Health Bureau · Health campaign series','https://docs.google.com/document/d/1drKwtfr6Oux89wRwus-TGBTiZmSmFoRB/edit?usp=sharing&ouid=106138053309827654018&rtpof=true&sd=true','var(--g)']
+];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+document.getElementById('docs').innerHTML=D.map(d=>`<a class="card" href="${esc(d[2])}" target="_blank" rel="noopener">
+ <span class="ic" style="background:${d[3]}">譯</span>
+ <span><strong class="zh">${esc(d[0])}</strong><strong class="en">${esc(d[1])}</strong>
+ <small class="zh">中譯英</small><small class="en">Chinese → English</small>
+ <em><span class="en">Open document ↗</span><span class="zh">開啟文件 ↗</span></em></span></a>`).join('');
+const root=document.documentElement,btns=[...document.querySelectorAll('.seg button')];
+const setL=l=>{root.lang=l;btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===l)));try{localStorage.setItem('vc-lang',l)}catch(e){}};
+let start='zh-Hant';try{start=localStorage.getItem('vc-lang')||start}catch(e){}
+setL(start);
+btns.forEach(b=>b.addEventListener('click',()=>setL(b.dataset.l)));
+const msg=document.getElementById('msg');
+document.getElementById('copy').addEventListener('click',async()=>{
+ const zh=root.lang!=='en';
+ try{await navigator.clipboard.writeText('mshappyj@gmail.com');msg.textContent=zh?'已複製 Email。':'Email copied.'}
+ catch(e){msg.textContent=(zh?'無法複製：':'Copy unavailable here: ')+'mshappyj@gmail.com'}
+});
+}
+</script>
+</body>
+</html>
